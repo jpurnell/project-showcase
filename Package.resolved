@@ -6,7 +6,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/jpurnell/DesignTokens.git",
       "state" : {
-        "revision" : "7dc690a4a2b5afd5f38c19e3ac8a5bf26a6cb4bb",
+        "revision" : "6771a896a08455609d38c4a664a9d43493af7903",
         "version" : "0.9.0"
       }
     },
