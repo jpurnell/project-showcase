@@ -1,13 +1,13 @@
 {
-  "originHash" : "306e960c20dece67591e1eba81d305704c1473ae5a0cf4b2e707fdadf9b8b7d5",
+  "originHash" : "cb14dfd9f023f0987c73e43aa4b88497759ceffda32715adce514a944e66a398",
   "pins" : [
     {
       "identity" : "designtokens",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/jpurnell/DesignTokens.git",
       "state" : {
-        "revision" : "6771a896a08455609d38c4a664a9d43493af7903",
-        "version" : "0.9.0"
+        "revision" : "a71f00075c4ebe76923ae55e58974bf8eaf087fb",
+        "version" : "1.1.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-argument-parser",
       "state" : {
-        "revision" : "626b5b7b2f45e1b0b1c6f4a309296d1d21d7311b",
-        "version" : "1.7.1"
+        "revision" : "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+        "version" : "1.8.2"
       }
     },
     {

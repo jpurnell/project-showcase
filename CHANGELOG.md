@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- **DesignTokens `from: "1.0.0"`** (was `0.9.0`; resolves to 1.1.0). The 1.x line follows Semantic Versioning for the
+  contract in DesignTokens' `STABILITY.md`. No source or test change was needed: ProjectShowcase uses only the core
+  `DesignTokens` product, and its theme and CSS output used here are unchanged. All 268 tests pass before and after.
+
 ### Added
 - **Release gate.** When a repository has moved but its newest release is not at least a minor
   bump (`x.Y.0`) past the one the page was last written from, `showcase sync` leaves the prose

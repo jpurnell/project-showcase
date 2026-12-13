@@ -212,7 +212,7 @@ Generates three SVG infographic files from a ProjectCard:
 - `<project>-releases.svg` — Release history timeline
 
 Colours, type and light/dark/increased-contrast variants come from the
-[DesignTokens](https://github.com/jpurnell/DesignTokens) package, embedded in each SVG as a
+[DesignTokens](https://github.com/jpurnell/DesignTokens) package (1.x, a stable API), embedded in each SVG as a
 `<style>` block, so the charts match a site built on the same tokens.
 
 ```

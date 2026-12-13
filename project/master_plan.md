@@ -245,7 +245,7 @@ This principle is operationalized in the **Adversarial Review** step of `design_
 
 ---
 
-**Last Updated:** 2026-11-10 — infographics moved to DesignTokens and the commit chart now uses real
+**Last Updated:** 2026-12-13 — DesignTokens pin moved from 0.9.0 to 1.0.0 (resolves 1.1.0); no code change, 268 tests unchanged. Previously, 2026-11-10 — infographics moved to DesignTokens and the commit chart now uses real
 per-month counts (tests 213 → 230). Previously, 2026-10-30: session reconciliation. Test counts 128 → 213 (42 suites). Added to Current Status:
 `sync`, `discover`, the approve step, infographics in `sync`, preservation of editorial fields, and master plans for the
 five repos that had none. Resolved (struck through, reasoning kept): the "five repos have no master plan" known issue,
